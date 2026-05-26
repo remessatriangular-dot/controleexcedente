@@ -1,0 +1,7 @@
+# Estrutura de diretórios para o projeto excedentes-web
+
+- backend/            # API FastAPI
+- frontend/           # SPA em vanilla JS + HTML (cdn) 
+- db/                # scripts SQL para criação das tabelas
+- docker/            # Dockerfile e docker‑compose
+- docs/              # documentação e diagramas
